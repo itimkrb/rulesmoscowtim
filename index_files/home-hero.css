@@ -29,9 +29,9 @@
 
 .bmw-wheel-carousel .hh-slide img {
   position: absolute;
-  left: var(--hero-photo-left);
-  top: var(--hero-photo-top);
-  width: var(--hero-photo-width);
+  /* left: var(--hero-photo-left); */
+  /* top: var(--hero-photo-top); */
+  /* width: var(--hero-photo-width); */
   height: auto;
   max-width: none;
   filter: none;
