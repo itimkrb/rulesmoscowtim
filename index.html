@@ -1,47 +1,34 @@
 <!doctype html>
-<html lang="ru"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#100c10">
-<title>Rules MSK — индивидуальные рулевые колёса</title>
-<meta name="description" content="Подбор и индивидуальная комплектация рулевых колёс. BMW, Mercedes-Benz, Porsche, Skoda, Volkswagen.">
-<link rel="stylesheet" href="assets/site.css">
-</head><body>
-<header class="header">
- <a class="brand" href="#home"><span class="brand-mark">R</span><span><b>RULES MSK</b><small>STEERING WHEELS</small></span></a>
- <nav><a href="#catalog">Каталог</a><a href="#brands">Марки авто</a><a href="#configurator">Конфигуратор</a><a href="#reviews">Отзывы</a></nav>
- <a class="contact" href="https://t.me/itimkrb" target="_blank" rel="noopener">Telegram ↗</a>
- <button class="menu" aria-label="Открыть меню" id="menuBtn">☰</button>
-</header>
-<main id="app">
-<section class="hero page" id="home">
- <div class="hero-copy"><span class="eyebrow">ИНДИВИДУАЛЬНОЕ ИЗГОТОВЛЕНИЕ</span>
- <h1>Руль под<br><em>Ваш характер</em></h1>
- <p>Подбор, комплектация и индивидуальный стиль рулевого колеса для вашего автомобиля.</p>
- <div class="hero-actions"><a class="btn primary" href="#catalog">Смотреть каталог</a><a class="btn outline" href="#configurator">Собрать свой руль</a></div>
- <div class="hero-note"><span class="dot"></span> Поможем подобрать совместимое решение</div></div>
- <div class="hero-visual"><img src="assets/source/catalog_files/f81-nov13.webp" alt="Рулевое колесо" onerror="this.style.display='none'"><div class="visual-label">CUSTOM STEERING WHEELS <b>01 / 05</b></div></div>
-</section>
-<section class="intro page"><div><span class="eyebrow">ПОДХОД К ДЕТАЛЯМ</span><h2>Не просто руль.<br><em>Продолжение автомобиля.</em></h2></div><p>Выберите марку, посмотрите доступные варианты или отправьте параметры автомобиля — подскажем по совместимости, материалам и функциям.</p></section>
-<section class="page" id="brands"><div class="section-head"><div><span class="eyebrow">ВЫБЕРИТЕ АВТОМОБИЛЬ</span><h2>Марки автомобилей</h2></div><p>Подбор начинается с марки и модели.</p></div><div class="brand-grid" id="brandGrid"></div></section>
-<section class="page" id="catalog"><div class="section-head"><div><span class="eyebrow">КОЛЛЕКЦИЯ</span><h2>Каталог рулей</h2></div><p>Фотографии из предоставленного архива.</p></div>
-<div class="filters"><input id="search" placeholder="Поиск по названию или кузову"><select id="brandFilter"><option value="">Все марки</option><option>BMW</option><option>Mercedes-Benz</option><option>Porsche</option><option>Skoda</option><option>Volkswagen</option><option>Универсальные / уточнить</option></select><span id="count"></span></div>
-<div class="product-grid" id="products"></div><p class="catalog-note">Фотографии показывают примеры исполнения. Совместимость с конкретным автомобилем, комплектацию и наличие необходимо подтвердить у менеджера.</p>
-</section>
-<section class="config page" id="configurator"><div class="section-head"><div><span class="eyebrow">ИНДИВИДУАЛЬНАЯ КОМПЛЕКТАЦИЯ</span><h2>Конфигуратор</h2></div><p>Соберите запрос — он откроется в Telegram.</p></div>
-<div class="config-layout"><div class="config-image"><img src="assets/source/catalog_files/f81-nov13.webp" alt="Пример рулевого колеса"></div><form id="configForm" class="config-form">
-<label>Марка автомобиля<select name="brand" required><option value="">Выберите марку</option><option>BMW</option><option>Mercedes-Benz</option><option>Porsche</option><option>Skoda</option><option>Volkswagen</option></select></label>
-<label>Модель / кузов<input name="model" placeholder="Например, G30, W213, Octavia A7" required></label>
-<label>Форма руля<select name="shape"><option>Круглый</option><option>Скошенный снизу</option><option>Индивидуальный вариант</option></select></label>
-<label>Материал<select name="material"><option>Гладкая кожа</option><option>Перфорированная кожа</option><option>Алькантара</option><option>Комбинированная отделка</option></select></label>
-<label>Дополнительные функции<select name="features"><option>Без дополнительных функций</option><option>Подогрев</option><option>Вибрация</option><option>Адаптивный круиз-контроль</option><option>Подогрев + вибрация + круиз</option></select></label>
-<label>Комментарий<textarea name="comment" rows="3" placeholder="Что важно учесть?"></textarea></label>
-<button class="btn primary full" type="submit">Отправить запрос в Telegram ↗</button><small>Отправка откроет Telegram с подготовленным сообщением. Никакие данные на сайте не сохраняются.</small>
-</form></div></section>
-<section class="page reviews" id="reviews"><div class="section-head"><div><span class="eyebrow">ОПЫТ ВЛАДЕЛЬЦЕВ</span><h2>Отзывы и примеры</h2></div><a class="text-link" href="https://t.me/itimkrb" target="_blank" rel="noopener">Связаться с нами ↗</a></div>
-<div class="review-grid" id="reviewGrid"></div></section>
-<section class="closing page"><span class="eyebrow">ЕСТЬ ВОПРОСЫ?</span><h2>Подберём руль<br><em>под ваш автомобиль.</em></h2><a class="btn primary" href="https://t.me/itimkrb" target="_blank" rel="noopener">Написать в Telegram ↗</a></section>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#10110f"><meta name="description" content="Rules Moscow Tim — индивидуальные рулевые колёса и стильные решения для интерьера вашего автомобиля.">
+<title>Rules Moscow Tim — рулевые колёса с характером</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="topline"><span>МОСКВА · ИНДИВИДУАЛЬНЫЙ СТИЛЬ</span><span>РУЛИ, КОТОРЫЕ ГОВОРЯТ ЗА ВАС</span></div>
+<header class="header"><a class="logo" href="#top"><span class="logo-mark">R</span><span>RULES <i>MOSCOW TIM</i></span></a><nav><a href="#works">Работы</a><a href="#about">Подход</a><a href="#brands">Марки</a></nav><a class="head-cta" href="https://t.me/itimkrb" target="_blank" rel="noopener">Обсудить проект <b>↗</b></a><button class="menu" aria-label="Открыть меню">☰</button></header>
+<main id="top">
+<section class="hero"><div class="hero-copy"><div class="eyebrow"><span></span> CUSTOM STEERING WHEELS</div><h1>ТВОЙ РУЛЬ.<br><em>ТВОИ ПРАВИЛА.</em></h1><p class="hero-lead">Деталь, которая меняет ощущение от всего автомобиля. Индивидуальный характер начинается с того, к чему ты прикасаешься каждый день.</p><div class="hero-actions"><a class="btn primary" href="https://t.me/itimkrb" target="_blank" rel="noopener">Создать свой руль <span>↗</span></a><a class="text-link" href="#works">Смотреть работы <span>↓</span></a></div><div class="hero-meta"><div><strong>01</strong><span>ТВОЯ ИДЕЯ</span></div><div><strong>02</strong><span>ТВОЙ СТИЛЬ</span></div><div><strong>03</strong><span>ТВОЙ АВТОМОБИЛЬ</span></div></div></div><div class="hero-visual"><div class="hero-image-wrap"><img src="assets/img/order-267.webp" alt="Индивидуальный руль BMW с карбоновыми элементами"><div class="image-tag">DETAIL / 001</div></div><div class="vertical-note">CRAFTED FOR YOUR DRIVE — RULES MOSCOW TIM</div><div class="hero-stamp">R<span>·</span>M</div></div><div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="line"></span><span>01 / 04</span></div></section>
+<div class="ticker"><div>INDIVIDUAL DESIGN <b>✳</b> PREMIUM DETAILS <b>✳</b> YOUR CAR YOUR RULES <b>✳</b> INDIVIDUAL DESIGN <b>✳</b> PREMIUM DETAILS <b>✳</b></div></div>
+<section class="intro section" id="about"><div class="section-kicker">01 / ФИЛОСОФИЯ</div><div class="intro-grid"><h2>НЕ ПРОСТО<br>ДЕТАЛЬ.<br><em>ПРОЯВЛЕНИЕ</em><br>ХАРАКТЕРА.</h2><div class="intro-text"><p class="big">Руль — точка контакта между тобой и дорогой. Он должен ощущаться именно твоим.</p><p>Подбираем визуальное решение под автомобиль и твой вкус: форма, материалы, фактура, акценты и цветовые детали. Никаких случайных сочетаний — только продуманный образ.</p><a class="under-link" href="https://t.me/itimkrb" target="_blank" rel="noopener">Обсудить свою идею <span>↗</span></a></div></div></section>
+<section class="works section" id="works"><div class="section-head"><div><div class="section-kicker">02 / ПОРТФОЛИО</div><h2>СДЕЛАНО <em>СО ВКУСОМ.</em></h2></div><a class="under-link desktop-only" href="https://t.me/itimkrb" target="_blank" rel="noopener">Хочу так же <span>↗</span></a></div><div class="work-grid">
+<article class="work-card large"><div class="work-photo"><img src="assets/img/order-267.webp" alt="Рулевое колесо BMW, карбон и спортивные детали" loading="lazy"><span class="work-number">01</span></div><div class="work-caption"><div><h3>SPORT / CARBON</h3><p>Выразительные детали и спортивный характер</p></div><span>↗</span></div></article>
+<article class="work-card"><div class="work-photo"><img src="assets/img/g88-dec11b.webp" alt="Индивидуальный руль BMW" loading="lazy"><span class="work-number">02</span></div><div class="work-caption"><div><h3>BMW / M STYLE</h3><p>Акцент на динамике</p></div><span>↗</span></div></article>
+<article class="work-card"><div class="work-photo"><img src="assets/img/order-porsche-P05.webp" alt="Рулевое колесо Porsche" loading="lazy"><span class="work-number">03</span></div><div class="work-caption"><div><h3>PORSCHE / DNA</h3><p>Чистая спортивная эстетика</p></div><span>↗</span></div></article>
+<article class="work-card"><div class="work-photo"><img src="assets/img/order-mercedes-006.webp" alt="Рулевое колесо Mercedes-Benz" loading="lazy"><span class="work-number">04</span></div><div class="work-caption"><div><h3>MERCEDES / ELEGANCE</h3><p>Сдержанный премиальный стиль</p></div><span>↗</span></div></article>
+<article class="work-card"><div class="work-photo"><img src="assets/img/order-258.webp" alt="Индивидуальное рулевое колесо" loading="lazy"><span class="work-number">05</span></div><div class="work-caption"><div><h3>DETAIL / CUSTOM</h3><p>Индивидуальные сочетания</p></div><span>↗</span></div></article>
+<article class="work-card"><div class="work-photo"><img src="assets/img/order-250.webp" alt="Спортивное рулевое колесо" loading="lazy"><span class="work-number">06</span></div><div class="work-caption"><div><h3>YOUR RULES</h3><p>Твой стиль — твой выбор</p></div><span>↗</span></div></article>
+</div><div class="mobile-center"><a class="btn outline" href="https://t.me/itimkrb" target="_blank" rel="noopener">Посмотреть больше работ ↗</a></div></section>
+<section class="statement"><div class="statement-inner"><span class="section-kicker">03 / ТВОЙ ПРОЕКТ</span><p>МЕНЬШЕ<br>КОМПРОМИССОВ.<br><em>БОЛЬШЕ ТЕБЯ.</em></p><a class="btn light" href="https://t.me/itimkrb" target="_blank" rel="noopener">Начать диалог <span>↗</span></a></div><div class="statement-orbit">R</div></section>
+<section class="process section"><div class="section-kicker">04 / КАК МЫ РАБОТАЕМ</div><h2>ПРОСТО. <em>ПОНЯТНО.</em><br>ПО ТВОИМ ПРАВИЛАМ.</h2><div class="steps"><div class="step"><span>01</span><h3>ЗНАКОМИМСЯ</h3><p>Ты рассказываешь об автомобиле и показываешь, что нравится.</p></div><div class="step"><span>02</span><h3>СОБИРАЕМ ИДЕЮ</h3><p>Обсуждаем стиль, детали и возможные варианты исполнения.</p></div><div class="step"><span>03</span><h3>СОГЛАСОВЫВАЕМ</h3><p>Уточняем совместимость, состав работ, сроки и стоимость.</p></div><div class="step"><span>04</span><h3>РЕАЛИЗУЕМ</h3><p>После согласования переходим к выполнению проекта.</p></div></div></section>
+<section class="brands section" id="brands"><div class="section-kicker">05 / АВТОМОБИЛИ</div><div class="brands-row"><h2>ТВОЯ МАРКА.<br><em>ТВОЙ ПОЧЕРК.</em></h2><div class="brand-list"><span>BMW</span><span>Mercedes-Benz</span><span>Porsche</span><span>Skoda</span><span>Volkswagen</span><small>И другие марки — совместимость уточняйте при обращении.</small></div></div></section>
+<section class="final-cta"><div class="final-top"><span>RULES MOSCOW TIM</span><span>EST. FOR YOUR DRIVE</span></div><h2>ГОТОВ СДЕЛАТЬ<br><em>ПО-СВОЕМУ?</em></h2><p>Напиши нам. Обсудим твой автомобиль и соберём идею, которая будет отражать именно тебя.</p><a class="btn primary" href="https://t.me/itimkrb" target="_blank" rel="noopener">Написать в Telegram <span>↗</span></a></section>
 </main>
-<footer><div class="brand"><span class="brand-mark">R</span><span><b>RULES MSK</b><small>STEERING WHEELS</small></span></div><p>Индивидуальные рулевые колёса</p><a href="https://t.me/itimkrb" target="_blank" rel="noopener">@itimkrb</a><small>© <span id="year"></span> RULES MSK</small></footer>
-<div class="modal" id="modal" aria-hidden="true"><div class="modal-card"><button class="modal-close" id="modalClose">×</button><img id="modalImage" alt=""><div><span class="eyebrow">ПРИМЕР ИСПОЛНЕНИЯ</span><h3 id="modalTitle"></h3><p>Уточните совместимость, доступные функции и комплектацию для вашего автомобиля.</p><a class="btn primary" id="modalTelegram" target="_blank" rel="noopener">Уточнить в Telegram ↗</a></div></div></div>
+<footer class="footer"><a class="logo" href="#top"><span class="logo-mark">R</span><span>RULES <i>MOSCOW TIM</i></span></a><span>РУЛЕВЫЕ КОЛЁСА С ХАРАКТЕРОМ</span><a href="https://t.me/itimkrb" target="_blank" rel="noopener">TELEGRAM ↗</a><span>© RULES MOSCOW TIM</span></footer>
+<a class="floating-tg" href="https://t.me/itimkrb" target="_blank" rel="noopener" aria-label="Написать в Telegram"><span>✈</span><b>Написать</b></a>
 <script src="assets/app.js"></script>
 </body></html>
