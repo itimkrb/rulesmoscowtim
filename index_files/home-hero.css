@@ -1,0 +1,94 @@
+.nt-hero .nt-hero-title {
+  font: 550 clamp(21px, 6vw, 38px)/1.2 Manrope, sans-serif;
+  margin: 0;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.wheel-visual-label {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  z-index: 1;
+  border-radius: 6px;
+  padding: 4px 7px;
+  background: #17191be8;
+  color: #fff;
+  font-size: 11px;
+  line-height: 1.3;
+  pointer-events: none;
+}
+
+.bmw-wheel-carousel .hh-slides {
+  background: #d2d2d2 !important;
+}
+
+.bmw-wheel-carousel .hh-slide {
+  transition-duration: .25s;
+}
+
+.bmw-wheel-carousel .hh-slide img {
+  position: absolute;
+  left: var(--hero-photo-left);
+  top: var(--hero-photo-top);
+  width: var(--hero-photo-width);
+  height: auto;
+  max-width: none;
+  filter: none;
+}
+
+/* Continue a narrow strip of the backdrop through any extra space at the sides. */
+.bmw-wheel-carousel .hh-slide.framed::before,
+.bmw-wheel-carousel .hh-slide.framed::after {
+  content: "";
+  position: absolute;
+  top: var(--hero-photo-top);
+  height: calc(var(--hero-photo-width) * 4 / 3);
+  background-image: var(--hero-photo);
+  background-repeat: no-repeat;
+  background-size: 10000% 100%;
+  transform: scaleX(-1);
+  pointer-events: none;
+}
+
+.bmw-wheel-carousel .hh-slide.framed::before {
+  left: 0;
+  width: max(0px, var(--hero-photo-left));
+  background-position: left center;
+}
+
+.bmw-wheel-carousel .hh-slide.framed::after {
+  right: 0;
+  width: max(0px, calc(100% - var(--hero-photo-left) - var(--hero-photo-width)));
+  background-position: right center;
+}
+
+.nt-hero .nt-cta .nt-btn.red {
+  background: #e22636;
+  color: #fff;
+}
+
+.nt-hero .nt-cta .nt-btn.red:hover {
+  background: #c91d2c;
+}
+
+@media (max-width: 900px) {
+  .mobile-nav {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 700px) {
+  .nt-hero-photo.hh-visual.bmw-wheel-carousel {
+    aspect-ratio: 1 !important;
+  }
+
+  .nt-hero-photo.bmw-wheel-carousel .hh-caption {
+    display: none !important;
+  }
+}
+
+/* Keep both catalogue and custom wheel choices visible on small screens. */
+.nt-home .nt-cta{flex-wrap:wrap;gap:12px}
+.nt-home .nt-cta .nt-btn.line{border:1px solid currentColor;color:inherit;background:transparent}
+@media(max-width:600px){.nt-home .nt-cta .nt-btn{width:100%;justify-content:center}}
